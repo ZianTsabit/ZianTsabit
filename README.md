@@ -1,5 +1,5 @@
-### Hello, I'm Zian👋. 
-I'm doing Software, Data, and Infrastucture Engineering Stuff.
+### Hello, I'm Ghazian👋. 
+Currently doing Software, Data, and Infrastucture Engineering Stuff.
 
 P.S. I use Arch btw...
 <br><br>
