@@ -5,15 +5,6 @@ P.S. I use Arch btw...
 <br><br>
 📫 Reach me via <a href="mailto:tsabitghazian@gmail.com" target="_blank">Email</a> | <a href="https://www.linkedin.com/in/ghaziantsabitalkamil/" target="_blank">LinkedIn</a>
 
-### 🏢 Experiences
-| Roles | Company | Duration |
-| --- | --- | --- |
-| Software Engineer - Data | [Cermati Fintech Group](https://cermati.group/) | June 2025 - Present |
-| Data Engineer | [Intiva](https://intiva.id/) | June 2022 - June 2025 |
-| Data Governance Intern | [Sinar Mas Land](https://www.sinarmasland.com/) | Apr 2024 - July 2024 |
-| Data Engineer Intern | [ITB Career Center](https://career.itb.ac.id/) | Sep 2023 - Dec 2023 |
-| Data Engineer Intern | [Cermati Fintech Group](https://cermati.group/) | May 2023 - Sep 2023 |
-
 ### Github Statistics
 
 <p align="left">
